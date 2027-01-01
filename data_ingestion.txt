@@ -1,11 +1,11 @@
-<<<<<<< HEAD
 Hey, i am not ingesting the data in this file (bug is fixed).
 Master here baby, let me also contribute to the project.
-=======
+
 Hey, i am ingesting the data in this file 
 Master here baby, let me also contribute to the project.
 
 
-
+Hehe I am learning GIT.
 I am fixing this bug
->>>>>>> bugfix2
+
+I am ingesting big data
